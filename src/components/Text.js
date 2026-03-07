@@ -3,9 +3,9 @@ import { useState, useEffect } from 'react';
 
 export function Text() {
     let [visible, setVisible] = useState(true);
-    useEffect (() => {setTimeout(() => setVisible(false), 5000)}, []);
+    useEffect(() => { setTimeout(() => setVisible(false), 5000) }, []);
 
-    return(
+    return (
         <div>
             {visible && <h2>Hello</h2>}
         </div>
