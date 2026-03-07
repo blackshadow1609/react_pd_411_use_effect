@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/react_pd_411_use_effect/static/css/main.4a74f5ec.css",
+    "main.js": "/react_pd_411_use_effect/static/js/main.d4ced74f.js",
+    "static/media/logo.svg": "/react_pd_411_use_effect/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
+    "index.html": "/react_pd_411_use_effect/index.html",
+    "main.4a74f5ec.css.map": "/react_pd_411_use_effect/static/css/main.4a74f5ec.css.map",
+    "main.d4ced74f.js.map": "/react_pd_411_use_effect/static/js/main.d4ced74f.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.4a74f5ec.css",
+    "static/js/main.d4ced74f.js"
+  ]
+}
